@@ -1,0 +1,106 @@
+{
+ "format": "anypim-plan/1",
+ "exported_at": "2026-11-30T12:00:00+00:00",
+ "plan": {
+  "type": "waermepumpe",
+  "kind": "instance",
+  "code": "VAI-WP-DHH-100-KFW",
+  "name_de": "Doppelhaushälfte 100 m², KfW 40, Fußbodenheizung",
+  "name_en": "Semi-detached house 100 m², KfW 40, underfloor heating",
+  "description_de": "Effizienzhaus KfW 40, 100 m², zwei Personen, Fußbodenheizung. Wenig Platz an der Grundstücksgrenze: Schall beachten.",
+  "description_en": "Efficiency house KfW 40, 100 m², two persons, underfloor heating. Little space at the property line: mind the noise.",
+  "base_quantity": 1,
+  "base_unit": "piece:piece",
+  "currency": "EUR",
+  "geometry": {
+   "layout": "row",
+   "gap": 500,
+   "align": "start"
+  },
+  "parameters": [
+   {
+    "attribute": "wp_wohnflaeche_m2",
+    "value": 100
+   },
+   {
+    "attribute": "wp_spez_heizlast_w_m2",
+    "value": 30
+   },
+   {
+    "attribute": "wp_personen",
+    "value": 2
+   },
+   {
+    "attribute": "wp_heizsystem",
+    "value": "Fußbodenheizung"
+   }
+  ]
+ },
+ "nodes": [
+  {
+   "type": "bedarf",
+   "name_de": "Wärmebedarf",
+   "name_en": "Heat demand",
+   "quantity": 1,
+   "unit": "piece:piece",
+   "quantity_formula": "{plan.wp_wohnflaeche_m2} * {plan.wp_spez_heizlast_w_m2} / 1000 + {plan.wp_personen} * 0.25",
+   "values": [
+    {
+     "attribute": "wp_waermebedarf_kw",
+     "value": 1
+    }
+   ],
+   "match_reason": "Heizlast (Wohnfläche × W/m²) und Warmwasser (0,25 kW je Person)"
+  },
+  {
+   "type": "bereich",
+   "name_de": "Außenaufstellung",
+   "name_en": "Outdoor installation",
+   "quantity": 1,
+   "unit": "piece:piece",
+   "children": [
+    {
+     "type": "baustein",
+     "name_de": "Wärmepumpe",
+     "name_en": "Heat pump",
+     "template": {
+      "code": "VAI-WP-8000049514"
+     },
+     "quantity": 1,
+     "unit": "piece:piece",
+     "match_reason": "kleinstes Gerät mit Heizleistung bei A-7/W35 ≥ 3,50 kW: 4,26 kW"
+    }
+   ]
+  },
+  {
+   "type": "bereich",
+   "name_de": "Zubehör",
+   "name_en": "Accessories",
+   "quantity": 1,
+   "unit": "piece:piece",
+   "children": [
+    {
+     "type": "offen",
+     "name_de": "Warmwasserspeicher",
+     "quantity": 1,
+     "unit": "piece:piece",
+     "match_reason": "150 l (50 l je Person, mindestens 150 l)"
+    },
+    {
+     "type": "offen",
+     "name_de": "Fundament oder Wandkonsole",
+     "quantity": 1,
+     "unit": "piece:piece",
+     "match_reason": "Außeneinheit 113 kg, 1100 × 450 mm"
+    },
+    {
+     "type": "offen",
+     "name_de": "Hydraulischer Anschluss",
+     "quantity": 1,
+     "unit": "piece:piece",
+     "match_reason": "Vor- und Rücklauf, Kondensatablauf"
+    }
+   ]
+  }
+ ]
+}

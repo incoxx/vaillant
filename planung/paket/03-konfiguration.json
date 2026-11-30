@@ -1,0 +1,245 @@
+{
+ "format": "anypim-plan-config/1",
+ "exported_at": "2026-11-30T12:00:00+00:00",
+ "plan_types": [
+  {
+   "technical_name": "waermepumpe",
+   "name_de": "Wärmepumpe",
+   "name_en": "Heat pump",
+   "description": "Vorauslegung von Luft/Wasser-Wärmepumpen (Vaillant, Daten aus IPEX): Wärmebedarf aus Wohnfläche, Gebäudestandard und Personen, passendes Gerät nach Heizleistung bei A-7, offene Positionen für Zubehör. Überschlag mit Richtwerten, ersetzt keine Heizlastberechnung nach DIN EN 12831.",
+   "icon": "heater",
+   "color": "#0E7490",
+   "terminology": {
+    "de": {
+     "plan": "Wärmepumpen-Projekt",
+     "plans": "Wärmepumpen-Projekte",
+     "template": "Baustein",
+     "templates": "Bausteine",
+     "node": "Position",
+     "nodes": "Positionen"
+    },
+    "en": {
+     "plan": "Heat pump project",
+     "plans": "Heat pump projects",
+     "template": "Building block",
+     "templates": "Building blocks",
+     "node": "Item",
+     "nodes": "Items"
+    }
+   },
+   "ai_guide": {
+    "questions": [
+     {
+      "question": "Wie groß ist die beheizte Wohnfläche?",
+      "default": "120 m²"
+     },
+     {
+      "question": "Welcher Gebäudestandard?",
+      "default": "Neubau ab 2016 (GEG)",
+      "options": [
+       "Passivhaus",
+       "Neubau KfW 40 / Effizienzhaus",
+       "Neubau ab 2016 (GEG)",
+       "Neubau 2002–2015 (EnEV)",
+       "Altbau saniert (Dämmung, neue Fenster)",
+       "Altbau teilsaniert",
+       "Altbau unsaniert"
+      ]
+     },
+     {
+      "question": "Wie viele Personen leben im Haushalt?",
+      "default": "3"
+     },
+     {
+      "question": "Welches Heizsystem?",
+      "default": "Fußbodenheizung",
+      "options": [
+       "Fußbodenheizung",
+       "Heizkörper"
+      ]
+     },
+     {
+      "question": "Ist für den Anschluss Drehstrom (400 V) vorhanden?",
+      "default": "ja",
+      "options": [
+       "ja",
+       "nein, nur 230 V"
+      ]
+     }
+    ],
+    "rules": [
+     "Spezifische Heizlast nach Gebäudestandard (W/m², Richtwerte): Passivhaus 15; Neubau KfW 40 / Effizienzhaus 30; Neubau ab 2016 (GEG) 35; Neubau 2002–2015 (EnEV) 45; Altbau saniert (Dämmung, neue Fenster) 60; Altbau teilsaniert 80; Altbau unsaniert 120. Parameter wp_spez_heizlast_w_m2.",
+     "Wärmebedarf (kW) = Wohnfläche × spezifische Heizlast / 1000 + Personen × 0,25 (Warmwasser). Als Position „Wärmebedarf“ (Knotentyp bedarf) mit der Mengenformel {plan.wp_wohnflaeche_m2} * {plan.wp_spez_heizlast_w_m2} / 1000 + {plan.wp_personen} * 0.25 und dem Wert wp_waermebedarf_kw = 1.",
+     "Gerät: das kleinste System, dessen Heizleistung bei A-7 mindestens den Wärmebedarf deckt; Fußbodenheizung → Heizleistung bei A-7/W35, Heizkörper → bei A-7/W55. Als Baustein VAI-WP-<Artikelnummer> einbinden.",
+     "Ohne Drehstrom nur Geräte mit 230 V wählen.",
+     "Bei wenig Abstand zum Nachbarn das Gerät mit der kleinsten Schallleistung wählen und auf den Flüsterbetrieb hinweisen.",
+     "Zubehör als offene Position: Warmwasserspeicher (50 l je Person, mindestens 150 l), bei Heizkörpern ein Pufferspeicher, Fundament oder Wandkonsole, hydraulischer Anschluss."
+    ],
+    "examples": [
+     {
+      "label": "Neubau 120 m²",
+      "text": "Einfamilienhaus mit 120 m², Neubau nach GEG, Fußbodenheizung, drei Personen. Welche Wärmepumpe passt?"
+     },
+     {
+      "label": "Altbau mit Heizkörpern",
+      "text": "Haus von 1985, 150 m², gedämmt und neue Fenster, Heizkörper, vier Personen. Der Gaskessel soll raus."
+     }
+    ]
+   },
+   "allows_templates": true,
+   "allows_instances": true,
+   "currency": "EUR",
+   "sort_order": 70,
+   "is_active": true,
+   "default_attribute_groups": [
+    "wp_projekt"
+   ],
+   "base_unit_group": "piece",
+   "default_base_unit": "piece:piece",
+   "geometry_attributes": {
+    "width": "ipex-dimension-width-5d6838",
+    "height": "ipex-dimension-height-b4e492",
+    "depth": "ipex-dimension-depth-a63435"
+   },
+   "product_categories": [
+    {
+     "hierarchy": "ipex",
+     "path": "/Systeme/"
+    }
+   ],
+   "node_types": [
+    {
+     "technical_name": "bereich",
+     "name_de": "Bereich",
+     "name_en": "Area",
+     "behavior": "group",
+     "color": "#64748B",
+     "counts_in_total": true,
+     "sort_order": 10,
+     "default_attribute_groups": []
+    },
+    {
+     "technical_name": "bedarf",
+     "name_de": "Wärmebedarf",
+     "name_en": "Heat demand",
+     "behavior": "group",
+     "color": "#DC2626",
+     "counts_in_total": true,
+     "sort_order": 20,
+     "default_attribute_groups": [
+      "wp_auslegung"
+     ]
+    },
+    {
+     "technical_name": "geraet",
+     "name_de": "Gerät",
+     "name_en": "Unit",
+     "behavior": "item",
+     "color": "#0E7490",
+     "counts_in_total": true,
+     "sort_order": 30,
+     "default_attribute_groups": []
+    },
+    {
+     "technical_name": "baustein",
+     "name_de": "Baustein",
+     "name_en": "Building block",
+     "behavior": "reference",
+     "color": "#2563EB",
+     "counts_in_total": true,
+     "sort_order": 40,
+     "default_attribute_groups": []
+    },
+    {
+     "technical_name": "offen",
+     "name_de": "Position offen",
+     "name_en": "Open item",
+     "behavior": "placeholder",
+     "color": "#F59E0B",
+     "counts_in_total": true,
+     "sort_order": 50,
+     "default_attribute_groups": []
+    }
+   ]
+  }
+ ],
+ "rollup_rules": [
+  {
+   "plan_type": "waermepumpe",
+   "attribute": "wp_waermebedarf_kw",
+   "label_de": "Wärmebedarf (kW)",
+   "label_en": "Heat demand (kW)",
+   "mode": "sum",
+   "sort_order": 0,
+   "missing": "ignore",
+   "scale_by_quantity": true,
+   "quantity_basis": "gross"
+  },
+  {
+   "plan_type": "waermepumpe",
+   "attribute": "ipex-heat-output-and-efficiency-heatpump-heat-output-a0c0c5",
+   "label_de": "Heizleistung A-7/W35",
+   "label_en": "Heat output A-7/W35",
+   "mode": "sum",
+   "sort_order": 10,
+   "missing": "ignore",
+   "scale_by_quantity": true,
+   "quantity_basis": "gross"
+  },
+  {
+   "plan_type": "waermepumpe",
+   "attribute": "ipex-heat-output-and-efficiency-heatpump-heat-output-660aa2",
+   "label_de": "Heizleistung A-7/W55",
+   "label_en": "Heat output A-7/W55",
+   "mode": "sum",
+   "sort_order": 20,
+   "missing": "ignore",
+   "scale_by_quantity": true,
+   "quantity_basis": "gross"
+  },
+  {
+   "plan_type": "waermepumpe",
+   "attribute": "ipex-electrical-power-connection-electrical-power-consumption-0f273f",
+   "label_de": "Elektrische Leistungsaufnahme (max)",
+   "label_en": "Electrical power consumption (max)",
+   "mode": "sum",
+   "sort_order": 30,
+   "missing": "ignore",
+   "scale_by_quantity": true,
+   "quantity_basis": "gross"
+  },
+  {
+   "plan_type": "waermepumpe",
+   "attribute": "ipex-dimension-weight-170765",
+   "label_de": "Gewicht",
+   "label_en": "Weight",
+   "mode": "sum",
+   "sort_order": 40,
+   "missing": "ignore",
+   "scale_by_quantity": true,
+   "quantity_basis": "gross"
+  },
+  {
+   "plan_type": "waermepumpe",
+   "attribute": "ipex-noise-emission-sound-power-level-ef37f5",
+   "label_de": "Schallleistung außen (max)",
+   "label_en": "Sound power outdoor (max)",
+   "mode": "max",
+   "sort_order": 50,
+   "missing": "ignore",
+   "scale_by_quantity": false,
+   "quantity_basis": "gross"
+  },
+  {
+   "plan_type": "waermepumpe",
+   "attribute": "ipex-heat-output-and-efficiency-heatpump-cop-473309",
+   "label_de": "COP A7/W35",
+   "label_en": "COP A7/W35",
+   "mode": "min",
+   "sort_order": 60,
+   "missing": "ignore",
+   "scale_by_quantity": false,
+   "quantity_basis": "gross"
+  }
+ ]
+}

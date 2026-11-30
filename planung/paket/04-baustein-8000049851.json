@@ -1,0 +1,58 @@
+{
+ "format": "anypim-plan/1",
+ "exported_at": "2026-11-30T12:00:00+00:00",
+ "plan": {
+  "type": "waermepumpe",
+  "kind": "template",
+  "code": "VAI-WP-8000049851",
+  "name_de": "Luft/Wasser-Wärmepumpe 12,14 kW, 400 V (8000049851)",
+  "name_en": "Air/water heat pump 12.14 kW, 400 V (8000049851)",
+  "description_de": "Monoblock-Wärmepumpe 8000049851: Heizleistung 12,14 kW bei A-7/W35 und 11,99 kW bei A-7/W55, COP 4,12 bei A7/W35, 400 V, Schallleistung außen bis 59,9 dB(A), 206 kg.",
+  "description_en": "Monobloc heat pump 8000049851: heat output 12.14 kW at A-7/W35 and 11.99 kW at A-7/W55, COP 4.12 at A7/W35, 400 V, outdoor sound power up to 59.9 dB(A), 206 kg.",
+  "base_quantity": 1,
+  "base_unit": "piece:piece",
+  "currency": "EUR",
+  "status": "released",
+  "revision": 1,
+  "revision_label": "Rev. 1",
+  "catalog": {
+   "hierarchy": "vaillant_bausteine",
+   "hierarchy_name": "Vaillant Bausteine",
+   "path": [
+    "Wärmepumpen"
+   ]
+  },
+  "ai_profile": {
+   "summary": "12,14 kW bei A-7/W35, 11,99 kW bei A-7/W55, 400 V",
+   "use_when": [
+    "Wärmebedarf bis 12,14 kW mit Fußbodenheizung",
+    "bis 11,99 kW mit Heizkörpern"
+   ],
+   "not_when": [
+    "Drehstrom fehlt"
+   ],
+   "includes": [
+    "Monoblock-Außeneinheit mit Verdichter- und Heizeinheit"
+   ]
+  },
+  "geometry": {
+   "layout": "row",
+   "gap": 0,
+   "align": "start"
+  }
+ },
+ "nodes": [
+  {
+   "type": "geraet",
+   "name_de": "Wärmepumpe",
+   "name_en": "Heat pump",
+   "product": {
+    "sku": "8000049851"
+   },
+   "quantity": 1,
+   "unit": "piece:piece",
+   "match_status": "confirmed",
+   "match_reason": "12,14 kW bei A-7/W35"
+  }
+ ]
+}

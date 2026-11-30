@@ -1,0 +1,83 @@
+{
+ "_meta": {
+  "format": "anypim-json",
+  "version": "1.0",
+  "exported_at": "2026-11-30T12:00:00+00:00",
+  "sections": [
+   "unit_groups",
+   "units",
+   "attribute_groups",
+   "attributes"
+  ]
+ },
+ "unit_groups": [
+  {
+   "technical_name": "piece",
+   "name_de": "Anzahl",
+   "name_en": "Count"
+  }
+ ],
+ "units": [
+  {
+   "technical_name": "piece",
+   "abbreviation": "Stk",
+   "unit_group": "piece",
+   "conversion_factor": 1,
+   "is_base_unit": true
+  }
+ ],
+ "attribute_groups": [
+  {
+   "technical_name": "wp_projekt",
+   "name_de": "Wärmepumpe: Haus",
+   "name_en": "Heat pump: house"
+  },
+  {
+   "technical_name": "wp_auslegung",
+   "name_de": "Wärmepumpe: Auslegung",
+   "name_en": "Heat pump: sizing"
+  }
+ ],
+ "attributes": [
+  {
+   "technical_name": "wp_wohnflaeche_m2",
+   "name_de": "Wohnfläche (m²)",
+   "name_en": "Living space (m²)",
+   "data_type": "Number",
+   "attribute_group": "wp_projekt",
+   "description": "beheizte Wohnfläche"
+  },
+  {
+   "technical_name": "wp_spez_heizlast_w_m2",
+   "name_de": "Spezifische Heizlast (W/m²)",
+   "name_en": "Specific heat load (W/m²)",
+   "data_type": "Number",
+   "attribute_group": "wp_projekt",
+   "description": "Richtwert nach Gebäudestandard, z. B. Neubau 35, Altbau saniert 60, unsaniert 120 W/m²"
+  },
+  {
+   "technical_name": "wp_personen",
+   "name_de": "Personen im Haushalt",
+   "name_en": "Persons in the household",
+   "data_type": "Number",
+   "attribute_group": "wp_projekt",
+   "description": "für den Warmwasserbedarf (0,25 kW je Person)"
+  },
+  {
+   "technical_name": "wp_heizsystem",
+   "name_de": "Heizsystem",
+   "name_en": "Heating system",
+   "data_type": "String",
+   "attribute_group": "wp_projekt",
+   "description": "Fußbodenheizung (Vorlauf 35 °C, Heizleistung bei A-7/W35) oder Heizkörper (Vorlauf 55 °C, A-7/W55)"
+  },
+  {
+   "technical_name": "wp_waermebedarf_kw",
+   "name_de": "Wärmebedarf (kW)",
+   "name_en": "Heat demand (kW)",
+   "data_type": "Number",
+   "attribute_group": "wp_auslegung",
+   "description": "Heizlast und Warmwasser; je Einheit der Bedarfsposition 1 kW, deren Menge die Formel rechnet"
+  }
+ ]
+}
