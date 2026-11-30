@@ -1,0 +1,41 @@
+{
+ "hinweis": "von erzeugen.py unabhängig von anyPIM gerechnet",
+ "projekte": {
+  "VAI-WP-EFH-120-NEUBAU": {
+   "waermebedarf_kw": 4.95,
+   "betriebspunkt": "a7w35",
+   "geraet": "8000049527",
+   "heizleistung_a7w35_kw": 5.59,
+   "heizleistung_a7w55_kw": 5.35,
+   "leistungsaufnahme_kw": 3.4,
+   "gewicht_kg": 113,
+   "schall_db": 55.6,
+   "reserve_kw": 0.64,
+   "offene_positionen": 3
+  },
+  "VAI-WP-EFH-150-SANIERT": {
+   "waermebedarf_kw": 10.0,
+   "betriebspunkt": "a7w55",
+   "geraet": "8000049686",
+   "heizleistung_a7w35_kw": 12.14,
+   "heizleistung_a7w55_kw": 10.89,
+   "leistungsaufnahme_kw": 5.8,
+   "gewicht_kg": 206,
+   "schall_db": 59.9,
+   "reserve_kw": 0.89,
+   "offene_positionen": 4
+  },
+  "VAI-WP-DHH-100-KFW": {
+   "waermebedarf_kw": 3.5,
+   "betriebspunkt": "a7w35",
+   "geraet": "8000049514",
+   "heizleistung_a7w35_kw": 4.26,
+   "heizleistung_a7w55_kw": 4.81,
+   "leistungsaufnahme_kw": 3.4,
+   "gewicht_kg": 113,
+   "schall_db": 52.7,
+   "reserve_kw": 0.76,
+   "offene_positionen": 3
+  }
+ }
+}

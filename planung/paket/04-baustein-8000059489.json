@@ -1,0 +1,56 @@
+{
+ "format": "anypim-plan/1",
+ "exported_at": "2026-11-30T12:00:00+00:00",
+ "plan": {
+  "type": "waermepumpe",
+  "kind": "template",
+  "code": "VAI-WP-8000059489",
+  "name_de": "Luft/Wasser-Wärmepumpe 4,26 kW, 230 V (8000059489)",
+  "name_en": "Air/water heat pump 4.26 kW, 230 V (8000059489)",
+  "description_de": "Monoblock-Wärmepumpe 8000059489: Heizleistung 4,26 kW bei A-7/W35 und 4,81 kW bei A-7/W55, COP 4,92 bei A7/W35, 230 V, Schallleistung außen bis 52,7 dB(A), 113 kg.",
+  "description_en": "Monobloc heat pump 8000059489: heat output 4.26 kW at A-7/W35 and 4.81 kW at A-7/W55, COP 4.92 at A7/W35, 230 V, outdoor sound power up to 52.7 dB(A), 113 kg.",
+  "base_quantity": 1,
+  "base_unit": "piece:piece",
+  "currency": "EUR",
+  "status": "released",
+  "revision": 1,
+  "revision_label": "Rev. 1",
+  "catalog": {
+   "hierarchy": "vaillant_bausteine",
+   "hierarchy_name": "Vaillant Bausteine",
+   "path": [
+    "Wärmepumpen"
+   ]
+  },
+  "ai_profile": {
+   "summary": "4,26 kW bei A-7/W35, 4,81 kW bei A-7/W55, 230 V",
+   "use_when": [
+    "Wärmebedarf bis 4,26 kW mit Fußbodenheizung",
+    "bis 4,81 kW mit Heizkörpern"
+   ],
+   "not_when": [],
+   "includes": [
+    "Monoblock-Außeneinheit mit Verdichter- und Heizeinheit"
+   ]
+  },
+  "geometry": {
+   "layout": "row",
+   "gap": 0,
+   "align": "start"
+  }
+ },
+ "nodes": [
+  {
+   "type": "geraet",
+   "name_de": "Wärmepumpe",
+   "name_en": "Heat pump",
+   "product": {
+    "sku": "8000059489"
+   },
+   "quantity": 1,
+   "unit": "piece:piece",
+   "match_status": "confirmed",
+   "match_reason": "4,26 kW bei A-7/W35"
+  }
+ ]
+}

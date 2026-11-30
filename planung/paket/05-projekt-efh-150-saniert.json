@@ -1,0 +1,113 @@
+{
+ "format": "anypim-plan/1",
+ "exported_at": "2026-11-30T12:00:00+00:00",
+ "plan": {
+  "type": "waermepumpe",
+  "kind": "instance",
+  "code": "VAI-WP-EFH-150-SANIERT",
+  "name_de": "Einfamilienhaus 150 m², saniert, Heizkörper",
+  "name_en": "Detached house 150 m², renovated, radiators",
+  "description_de": "Altbau von 1985, Dämmung und neue Fenster, 150 m², vier Personen, Heizkörper (Vorlauf 55 °C). Ersetzt einen Gaskessel.",
+  "description_en": "Built 1985, insulated with new windows, 150 m², four persons, radiators (flow 55 °C). Replaces a gas boiler.",
+  "base_quantity": 1,
+  "base_unit": "piece:piece",
+  "currency": "EUR",
+  "geometry": {
+   "layout": "row",
+   "gap": 500,
+   "align": "start"
+  },
+  "parameters": [
+   {
+    "attribute": "wp_wohnflaeche_m2",
+    "value": 150
+   },
+   {
+    "attribute": "wp_spez_heizlast_w_m2",
+    "value": 60
+   },
+   {
+    "attribute": "wp_personen",
+    "value": 4
+   },
+   {
+    "attribute": "wp_heizsystem",
+    "value": "Heizkörper"
+   }
+  ]
+ },
+ "nodes": [
+  {
+   "type": "bedarf",
+   "name_de": "Wärmebedarf",
+   "name_en": "Heat demand",
+   "quantity": 1,
+   "unit": "piece:piece",
+   "quantity_formula": "{plan.wp_wohnflaeche_m2} * {plan.wp_spez_heizlast_w_m2} / 1000 + {plan.wp_personen} * 0.25",
+   "values": [
+    {
+     "attribute": "wp_waermebedarf_kw",
+     "value": 1
+    }
+   ],
+   "match_reason": "Heizlast (Wohnfläche × W/m²) und Warmwasser (0,25 kW je Person)"
+  },
+  {
+   "type": "bereich",
+   "name_de": "Außenaufstellung",
+   "name_en": "Outdoor installation",
+   "quantity": 1,
+   "unit": "piece:piece",
+   "children": [
+    {
+     "type": "baustein",
+     "name_de": "Wärmepumpe",
+     "name_en": "Heat pump",
+     "template": {
+      "code": "VAI-WP-8000049686"
+     },
+     "quantity": 1,
+     "unit": "piece:piece",
+     "match_reason": "kleinstes Gerät mit Heizleistung bei A-7/W55 ≥ 10,00 kW: 10,89 kW"
+    }
+   ]
+  },
+  {
+   "type": "bereich",
+   "name_de": "Zubehör",
+   "name_en": "Accessories",
+   "quantity": 1,
+   "unit": "piece:piece",
+   "children": [
+    {
+     "type": "offen",
+     "name_de": "Warmwasserspeicher",
+     "quantity": 1,
+     "unit": "piece:piece",
+     "match_reason": "200 l (50 l je Person, mindestens 150 l)"
+    },
+    {
+     "type": "offen",
+     "name_de": "Pufferspeicher",
+     "quantity": 1,
+     "unit": "piece:piece",
+     "match_reason": "Heizkörper: Pufferspeicher für Abtauung und Mindestvolumenstrom"
+    },
+    {
+     "type": "offen",
+     "name_de": "Fundament oder Wandkonsole",
+     "quantity": 1,
+     "unit": "piece:piece",
+     "match_reason": "Außeneinheit 206 kg, 1100 × 450 mm"
+    },
+    {
+     "type": "offen",
+     "name_de": "Hydraulischer Anschluss",
+     "quantity": 1,
+     "unit": "piece:piece",
+     "match_reason": "Vor- und Rücklauf, Kondensatablauf"
+    }
+   ]
+  }
+ ]
+}
