@@ -20,7 +20,8 @@ ANYPIM=/var/www/anypim/app anypim-paket/erzeugen.sh --import    # schreiben und 
 php artisan pim:ipex-import --aus-paket=/pfad/zu/vaillant/anypim-paket   # vorhandenes Paket einspielen
 ```
 
-Über die Oberfläche geht bisher nur der Teil ohne ETIM: `ipex-anypim.json` unter Datenaustausch ▸ JSON Export/Import.
+Über die Oberfläche (anyPIM ab dem Importpaket, Modul `etim`): den Ordner `anypim-paket` als ZIP unter
+**Datenaustausch ▸ Importpaket** hochladen, prüfen, einspielen.
 
 ## Ergebnis (30.11.2026)
 
