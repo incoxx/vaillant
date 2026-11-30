@@ -1,0 +1,15 @@
+[
+  {"source": "Heizleistung für A7/W35 bei ΔT=5 K (Nach EN 14511)", "target": "EF025889", "type": "direct"},
+  {"source": "Heizleistung für A-7/W35 (Nach EN 14511)", "target": "EF017054", "type": "direct"},
+  {"source": "Kühlleistung für A35/W7 bei ΔT=5 K (Nach EN 14511)", "target": "EF009442", "type": "direct"},
+  {"source": "Kältemittel", "target": "EF024945", "type": "value_map", "mapping": {"R32": "EV015317", "R134a": "EV022300", "R290": "EV022510", "R407C": "EV022304", "R410A": "EV022305", "R744": "EV018214"}},
+  {"source": "Höhe (ohne Verpackung)", "target": "EF000040", "type": "direct"},
+  {"source": "Breite (ohne Verpackung)", "target": "EF000008", "type": "direct"},
+  {"source": "Tiefe (ohne Verpackung)", "target": "EF000049", "type": "direct"},
+  {"source": "Gewicht (ohne Verpackung)", "target": "EF000167", "type": "direct"},
+  {"source": "Luftvolumenstrom (max)", "target": "EF006340", "type": "direct"},
+  {"source": "Betriebsdruck Heizkreis (max)", "target": "EF025885", "type": "direct"},
+  {"source": "Restförderhöhe bei ΔT=5 K , Heizungsvorlauf (für W35)", "target": "EF009427", "type": "unit_convert", "factor": 0.001, "fromUnit": "mbar", "toUnit": "bar"},
+  {"source": "Volumenstrom bei ΔT=5 K , Heizungsvorlauf (für W35)", "target": "EF025884", "type": "unit_convert", "factor": 0.000277777778, "fromUnit": "l/h", "toUnit": "l/s"},
+  {"source": "Raumheizungs-Energieeffizienz ηs (Mitteltemperatur, durchschnittliches Klima)", "target": "EF019050", "type": "direct"}
+]

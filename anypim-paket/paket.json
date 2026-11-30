@@ -1,0 +1,13 @@
+{
+    "format": "anypim-ipex-paket/1",
+    "files": {
+        "document": "ipex-anypim.json",
+        "models": [
+            "etim-etim_10_0.json",
+            "etim-etim_9_0.json",
+            "etim-etim_8_0.json"
+        ],
+        "assignment": "etim-zuordnung.json",
+        "report": "bericht.json"
+    }
+}

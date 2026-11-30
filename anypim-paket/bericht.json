@@ -1,0 +1,424 @@
+{
+    "ipex": {
+        "systems": 14,
+        "components": 26,
+        "shared_components": {
+            "IPEX-HU-84696cce": [
+                "8000033712",
+                "8000049529"
+            ],
+            "IPEX-CU-12d70677": [
+                "8000033712",
+                "8000049529",
+                "8000049684"
+            ],
+            "IPEX-OU-494d0c2c": [
+                "8000033712",
+                "8000033713",
+                "8000049529",
+                "8000049684",
+                "8000049686",
+                "8000049691",
+                "8000049838",
+                "8000049851"
+            ],
+            "IPEX-HU-46d570a8": [
+                "8000049514",
+                "8000059489"
+            ],
+            "IPEX-CU-5bb9bb6a": [
+                "8000049514",
+                "8000059489"
+            ],
+            "IPEX-OU-ff56ecf4": [
+                "8000049514",
+                "8000059489"
+            ],
+            "IPEX-OU-9b3617e0": [
+                "8000049527",
+                "8000049528",
+                "8000049839",
+                "8000049849"
+            ]
+        },
+        "attributes": 194,
+        "values": 2858,
+        "units": [
+            "%",
+            "mbar",
+            "mm",
+            "kg",
+            "l",
+            "°C",
+            "m",
+            "A",
+            "bar",
+            "1/min",
+            "l/h",
+            "kW",
+            "W",
+            "dB(A)",
+            "t",
+            "m³/h"
+        ],
+        "gaps": {
+            "placeholder": [
+                {
+                    "sku": "8000033712",
+                    "component": "heating_unit_centralized",
+                    "name": "Druckverlust, Inneneinheit (Widerstand bei nominellem Massenstrom)",
+                    "id": "603834",
+                    "value": "999.999 mbar"
+                },
+                {
+                    "sku": "8000033713",
+                    "component": "heating_unit_centralized",
+                    "name": "Druckverlust, Inneneinheit (Widerstand bei nominellem Massenstrom)",
+                    "id": "604067",
+                    "value": "999.999 mbar"
+                },
+                {
+                    "sku": "8000049514",
+                    "component": "heating_unit_centralized",
+                    "name": "Druckverlust, Inneneinheit (Widerstand bei nominellem Massenstrom)",
+                    "id": "603135",
+                    "value": "999.999 mbar"
+                },
+                {
+                    "sku": "8000049527",
+                    "component": "heating_unit_centralized",
+                    "name": "Druckverlust, Inneneinheit (Widerstand bei nominellem Massenstrom)",
+                    "id": "603368",
+                    "value": "999.999 mbar"
+                },
+                {
+                    "sku": "8000049527",
+                    "component": "heating_unit_centralized",
+                    "name": "Betriebsdruck Heizkreis (max)",
+                    "id": "603387",
+                    "value": "999.999 bar"
+                },
+                {
+                    "sku": "8000049527",
+                    "component": "heat_pump_compressor_unit",
+                    "name": "Leistungsaufnahme für A7/W35 bei ΔT=5 K (Nach EN 14511) (bei maximaler Wärmeleistung)",
+                    "id": "603493",
+                    "value": "999.999 kW / 999.999 kW / 999.999"
+                },
+                {
+                    "sku": "8000049527",
+                    "component": "heat_pump_compressor_unit",
+                    "name": "Heizleistung für A7/W35 bei ΔT=5 K (Nach EN 14511) (bei maximaler Wärmeleistung)",
+                    "id": "603493",
+                    "value": "999.999 kW / 999.999 kW / 999.999"
+                },
+                {
+                    "sku": "8000049527",
+                    "component": "heat_pump_compressor_unit",
+                    "name": "Leistungszahl (COP) für A7/W35 bei ΔT=5 K (Nach EN 14511) (bei maximaler Wärmeleistung)",
+                    "id": "603493",
+                    "value": "999.999 kW / 999.999 kW / 999.999"
+                },
+                {
+                    "sku": "8000049528",
+                    "component": "heating_unit_centralized",
+                    "name": "Druckverlust, Inneneinheit (Widerstand bei nominellem Massenstrom)",
+                    "id": "603601",
+                    "value": "999.999 mbar"
+                },
+                {
+                    "sku": "8000049529",
+                    "component": "heating_unit_centralized",
+                    "name": "Druckverlust, Inneneinheit (Widerstand bei nominellem Massenstrom)",
+                    "id": "603834",
+                    "value": "999.999 mbar"
+                },
+                {
+                    "sku": "8000049684",
+                    "component": "heating_unit_centralized",
+                    "name": "Druckverlust, Inneneinheit (Widerstand bei nominellem Massenstrom)",
+                    "id": "654002",
+                    "value": "999.999 mbar"
+                },
+                {
+                    "sku": "8000049684",
+                    "component": "heating_unit_centralized",
+                    "name": "Betriebsdruck Heizkreis (max)",
+                    "id": "654014",
+                    "value": "999.999 bar"
+                },
+                {
+                    "sku": "8000049691",
+                    "component": "heating_unit_centralized",
+                    "name": "Betriebsdruck Heizkreis (max)",
+                    "id": "653809",
+                    "value": "999.999 bar"
+                },
+                {
+                    "sku": "8000049838",
+                    "component": "heating_unit_centralized",
+                    "name": "Betriebsdruck Heizkreis (max)",
+                    "id": "654526",
+                    "value": "999.999 bar"
+                },
+                {
+                    "sku": "8000049839",
+                    "component": "heating_unit_centralized",
+                    "name": "Druckverlust, Inneneinheit (Widerstand bei nominellem Massenstrom)",
+                    "id": "654206",
+                    "value": "999.999 mbar"
+                },
+                {
+                    "sku": "8000049839",
+                    "component": "heating_unit_centralized",
+                    "name": "Betriebsdruck Heizkreis (max)",
+                    "id": "654218",
+                    "value": "999.999 bar"
+                },
+                {
+                    "sku": "8000049849",
+                    "component": "heating_unit_centralized",
+                    "name": "Druckverlust, Inneneinheit (Widerstand bei nominellem Massenstrom)",
+                    "id": "654411",
+                    "value": "999.999 mbar"
+                },
+                {
+                    "sku": "8000049849",
+                    "component": "heating_unit_centralized",
+                    "name": "Betriebsdruck Heizkreis (max)",
+                    "id": "654423",
+                    "value": "999.999 bar"
+                },
+                {
+                    "sku": "8000049851",
+                    "component": "heating_unit_centralized",
+                    "name": "Druckverlust, Inneneinheit (Widerstand bei nominellem Massenstrom)",
+                    "id": "654822",
+                    "value": "999.999 mbar"
+                },
+                {
+                    "sku": "8000059489",
+                    "component": "heating_unit_centralized",
+                    "name": "Druckverlust, Inneneinheit (Widerstand bei nominellem Massenstrom)",
+                    "id": "603135",
+                    "value": "999.999 mbar"
+                }
+            ],
+            "empty_tuple": [
+                {
+                    "sku": "8000033712",
+                    "component": "heat_pump_compressor_unit",
+                    "table": "noiseEmissionTable",
+                    "id": "610237"
+                },
+                {
+                    "sku": "8000033713",
+                    "component": "heat_pump_compressor_unit",
+                    "table": "noiseEmissionTable",
+                    "id": "610244"
+                },
+                {
+                    "sku": "8000049514",
+                    "component": "heat_pump_compressor_unit",
+                    "table": "noiseEmissionTable",
+                    "id": "665911"
+                },
+                {
+                    "sku": "8000049527",
+                    "component": "heat_pump_compressor_unit",
+                    "table": "heatOutputAndEfficiencyHeatpumpTable",
+                    "id": "610259"
+                },
+                {
+                    "sku": "8000049529",
+                    "component": "heat_pump_compressor_unit",
+                    "table": "noiseEmissionTable",
+                    "id": "610237"
+                },
+                {
+                    "sku": "8000049684",
+                    "component": "heating_unit_centralized",
+                    "table": "limitationsTable",
+                    "id": "687015"
+                },
+                {
+                    "sku": "8000049684",
+                    "component": "heat_pump_compressor_unit",
+                    "table": "noiseEmissionTable",
+                    "id": "654037"
+                },
+                {
+                    "sku": "8000049686",
+                    "component": "heat_pump_compressor_unit",
+                    "table": "noiseEmissionTable",
+                    "id": "653934"
+                },
+                {
+                    "sku": "8000049691",
+                    "component": "heat_pump_compressor_unit",
+                    "table": "noiseEmissionTable",
+                    "id": "653832"
+                },
+                {
+                    "sku": "8000049838",
+                    "component": "heat_pump_compressor_unit",
+                    "table": "noiseEmissionTable",
+                    "id": "654549"
+                },
+                {
+                    "sku": "8000049851",
+                    "component": "heat_pump_compressor_unit",
+                    "table": "noiseEmissionTable",
+                    "id": "654855"
+                },
+                {
+                    "sku": "8000059489",
+                    "component": "heat_pump_compressor_unit",
+                    "table": "noiseEmissionTable",
+                    "id": "665911"
+                }
+            ],
+            "name_generated": [
+                {
+                    "sku": "8000033712",
+                    "name": "Wärmepumpe (Luft/Wasser) Monoblock-Ausführung 8000033712"
+                },
+                {
+                    "sku": "8000033713",
+                    "name": "Wärmepumpe (Luft/Wasser) Monoblock-Ausführung 8000033713"
+                },
+                {
+                    "sku": "8000049514",
+                    "name": "Wärmepumpe (Luft/Wasser) Monoblock-Ausführung 8000049514"
+                },
+                {
+                    "sku": "8000049527",
+                    "name": "Wärmepumpe (Luft/Wasser) Monoblock-Ausführung 8000049527"
+                },
+                {
+                    "sku": "8000049528",
+                    "name": "Wärmepumpe (Luft/Wasser) Monoblock-Ausführung 8000049528"
+                },
+                {
+                    "sku": "8000049529",
+                    "name": "Wärmepumpe (Luft/Wasser) Monoblock-Ausführung 8000049529"
+                },
+                {
+                    "sku": "8000049684",
+                    "name": "Wärmepumpe (Luft/Wasser) Monoblock-Ausführung 8000049684"
+                },
+                {
+                    "sku": "8000049686",
+                    "name": "Wärmepumpe (Luft/Wasser) Monoblock-Ausführung 8000049686"
+                },
+                {
+                    "sku": "8000049691",
+                    "name": "Wärmepumpe (Luft/Wasser) Monoblock-Ausführung 8000049691"
+                },
+                {
+                    "sku": "8000049838",
+                    "name": "Wärmepumpe (Luft/Wasser) Monoblock-Ausführung 8000049838"
+                },
+                {
+                    "sku": "8000049839",
+                    "name": "Wärmepumpe (Luft/Wasser) Monoblock-Ausführung 8000049839"
+                },
+                {
+                    "sku": "8000049849",
+                    "name": "Wärmepumpe (Luft/Wasser) Monoblock-Ausführung 8000049849"
+                },
+                {
+                    "sku": "8000049851",
+                    "name": "Wärmepumpe (Luft/Wasser) Monoblock-Ausführung 8000049851"
+                },
+                {
+                    "sku": "8000059489",
+                    "name": "Wärmepumpe (Luft/Wasser) Monoblock-Ausführung 8000059489"
+                }
+            ]
+        }
+    },
+    "etim_models": [
+        {
+            "release": "ETIM-10.0",
+            "classes": 1,
+            "features": 88,
+            "missing_classes": []
+        },
+        {
+            "release": "ETIM-9.0",
+            "classes": 1,
+            "features": 68,
+            "missing_classes": []
+        },
+        {
+            "release": "ETIM-8.0",
+            "classes": 1,
+            "features": 64,
+            "missing_classes": []
+        }
+    ],
+    "etim_assignment": {
+        "products": 14,
+        "unknown_products": [],
+        "empty": {
+            "EF006340": [
+                "8000033712",
+                "8000033713",
+                "8000049514",
+                "8000049527",
+                "8000049528",
+                "8000049529",
+                "8000049684",
+                "8000049686",
+                "8000049691",
+                "8000049838",
+                "8000049839",
+                "8000049849",
+                "8000049851",
+                "8000059489"
+            ],
+            "EF009442": [
+                "8000033712",
+                "8000033713",
+                "8000049514",
+                "8000049527",
+                "8000049528",
+                "8000049529",
+                "8000049684",
+                "8000049686",
+                "8000049691",
+                "8000049838",
+                "8000049839",
+                "8000049849",
+                "8000049851",
+                "8000059489"
+            ]
+        },
+        "mappings": {
+            "EF025889": "ipex-heat-output-and-efficiency-heatpump-heat-output-70449d",
+            "EF017054": "ipex-heat-output-and-efficiency-heatpump-heat-output-a0c0c5",
+            "EF009442": "ipex-cooling-output-and-efficiency-heat-pump-cooling-output-e614b7",
+            "EF024945": "ipex-refrigerant-refrigerant-designation-63701a",
+            "EF000040": "ipex-dimension-height-b4e492",
+            "EF000008": "ipex-dimension-width-5d6838",
+            "EF000049": "ipex-dimension-depth-a63435",
+            "EF000167": "ipex-dimension-weight-170765",
+            "EF006340": "ipex-air-volume-flow-air-volume-flow-cb0d6d",
+            "EF025885": "ipex-limitations-limiting-value-0c3bee",
+            "EF009427": "ipex-mass-flow-rates-remaining-pressure-head-2caae8",
+            "EF025884": "ipex-mass-flow-rates-flow-rate-0fd1ac",
+            "EF019050": "ipex-article-erp-seasonal-space-heating-energy-efficiency-medium-temp-average-fb0b34",
+            "EF025890": "ipex-heat-output-and-efficiency-heatpump-cop-473309",
+            "EF009441": "ipex-cooling-output-and-efficiency-heat-pump-cooling-output-303869",
+            "EF013833": "ipex-refrigerant-refrigerant-quantity-c506ed"
+        },
+        "ambiguous": [],
+        "direct_values": 616,
+        "unresolved": [],
+        "carried": {
+            "ETIM-9.0": 434,
+            "ETIM-8.0": 406
+        }
+    }
+}
