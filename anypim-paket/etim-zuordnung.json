@@ -1,0 +1,5886 @@
+{
+    "format": "anypim-etim-zuordnung/1",
+    "sourceHierarchy": "ipex",
+    "skus": {
+        "8000033712": "EC012034",
+        "8000033713": "EC012034",
+        "8000049514": "EC012034",
+        "8000049527": "EC012034",
+        "8000049528": "EC012034",
+        "8000049529": "EC012034",
+        "8000049684": "EC012034",
+        "8000049686": "EC012034",
+        "8000049691": "EC012034",
+        "8000049838": "EC012034",
+        "8000049839": "EC012034",
+        "8000049849": "EC012034",
+        "8000049851": "EC012034",
+        "8000059489": "EC012034"
+    },
+    "mappings": [
+        {
+            "source": "ipex-heat-output-and-efficiency-heatpump-heat-output-70449d",
+            "target": "EF025889",
+            "type": "direct"
+        },
+        {
+            "source": "ipex-heat-output-and-efficiency-heatpump-heat-output-a0c0c5",
+            "target": "EF017054",
+            "type": "direct"
+        },
+        {
+            "source": "ipex-cooling-output-and-efficiency-heat-pump-cooling-output-e614b7",
+            "target": "EF009442",
+            "type": "direct"
+        },
+        {
+            "source": "ipex-refrigerant-refrigerant-designation-63701a",
+            "target": "EF024945",
+            "type": "value_map",
+            "mapping": {
+                "R32": "EV015317",
+                "R134a": "EV022300",
+                "R290": "EV022510",
+                "R407C": "EV022304",
+                "R410A": "EV022305",
+                "R744": "EV018214"
+            }
+        },
+        {
+            "source": "ipex-dimension-height-b4e492",
+            "target": "EF000040",
+            "type": "direct"
+        },
+        {
+            "source": "ipex-dimension-width-5d6838",
+            "target": "EF000008",
+            "type": "direct"
+        },
+        {
+            "source": "ipex-dimension-depth-a63435",
+            "target": "EF000049",
+            "type": "direct"
+        },
+        {
+            "source": "ipex-dimension-weight-170765",
+            "target": "EF000167",
+            "type": "direct"
+        },
+        {
+            "source": "ipex-air-volume-flow-air-volume-flow-cb0d6d",
+            "target": "EF006340",
+            "type": "direct"
+        },
+        {
+            "source": "ipex-limitations-limiting-value-0c3bee",
+            "target": "EF025885",
+            "type": "direct"
+        },
+        {
+            "source": "ipex-mass-flow-rates-remaining-pressure-head-2caae8",
+            "target": "EF009427",
+            "type": "unit_convert",
+            "factor": 0.001,
+            "fromUnit": "mbar",
+            "toUnit": "bar"
+        },
+        {
+            "source": "ipex-mass-flow-rates-flow-rate-0fd1ac",
+            "target": "EF025884",
+            "type": "unit_convert",
+            "factor": 0.000277777778,
+            "fromUnit": "l/h",
+            "toUnit": "l/s"
+        },
+        {
+            "source": "ipex-article-erp-seasonal-space-heating-energy-efficiency-medium-temp-average-fb0b34",
+            "target": "EF019050",
+            "type": "direct"
+        },
+        {
+            "source": "ipex-heat-output-and-efficiency-heatpump-cop-473309",
+            "target": "EF025890",
+            "type": "direct"
+        },
+        {
+            "source": "ipex-cooling-output-and-efficiency-heat-pump-cooling-output-303869",
+            "target": "EF009441",
+            "type": "direct"
+        },
+        {
+            "source": "ipex-refrigerant-refrigerant-quantity-c506ed",
+            "target": "EF013833",
+            "type": "direct"
+        }
+    ],
+    "values": [
+        {
+            "sku": "8000033712",
+            "feature": "EF024378",
+            "value": "EV007124",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF024378",
+            "value": "EV007124",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF024378",
+            "value": "EV007124",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF024378",
+            "value": "EV007124",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF024378",
+            "value": "EV007124",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF024378",
+            "value": "EV007124",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF024378",
+            "value": "EV007124",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF024378",
+            "value": "EV007124",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF024378",
+            "value": "EV007124",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF024378",
+            "value": "EV007124",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF024378",
+            "value": "EV007124",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF024378",
+            "value": "EV007124",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF024378",
+            "value": "EV007124",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF024378",
+            "value": "EV007124",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF009364",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF009364",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF009364",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF009364",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF009364",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF009364",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF009364",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF009364",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF009364",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF009364",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF009364",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF009364",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF009364",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF009364",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF021349",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF021349",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF021349",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF021349",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF021349",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF021349",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF021349",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF021349",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF021349",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF021349",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF021349",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF021349",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF021349",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF021349",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF000462",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF000462",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF000462",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF000462",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF000462",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF000462",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF000462",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF000462",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF000462",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF000462",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF000462",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF000462",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF000462",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF000462",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF026384",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF026384",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF026384",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF026384",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF026384",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF026384",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF026384",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF026384",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF026384",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF026384",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF026384",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF026384",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF026384",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF026384",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF009424",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF009424",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF009424",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF009424",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF009424",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF009424",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF009424",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF009424",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF009424",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF009424",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF009424",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF009424",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF009424",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF009424",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF021195",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF021195",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF021195",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF021195",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF021195",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF021195",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF021195",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF021195",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF021195",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF021195",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF021195",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF021195",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF021195",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF021195",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF009459",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF009459",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF009459",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF009459",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF009459",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF009459",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF009459",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF009459",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF009459",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF009459",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF009459",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF009459",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF009459",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF009459",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF009440",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF009440",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF009440",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF009440",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF009440",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF009440",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF009440",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF009440",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF009440",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF009440",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF009440",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF009440",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF009440",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF009440",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF023919",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF023919",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF023919",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF023919",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF023919",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF023919",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF023919",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF023919",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF023919",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF023919",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF023919",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF023919",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF023919",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF023919",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF020666",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF020666",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF020666",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF020666",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF020666",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF020666",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF020666",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF020666",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF020666",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF020666",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF020666",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF020666",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF020666",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF020666",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF009386",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF009386",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF009386",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF009386",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF009386",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF009386",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF009386",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF009386",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF009386",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF009386",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF009386",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF009386",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF009386",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF009386",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF019090",
+            "value": false,
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF019090",
+            "value": false,
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF019090",
+            "value": false,
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF019090",
+            "value": false,
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF019090",
+            "value": false,
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF019090",
+            "value": false,
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF019090",
+            "value": false,
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF019090",
+            "value": false,
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF019090",
+            "value": false,
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF019090",
+            "value": false,
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF019090",
+            "value": false,
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF019090",
+            "value": false,
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF019090",
+            "value": false,
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF019090",
+            "value": false,
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF009387",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF009387",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF009387",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF009387",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF009387",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF009387",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF009387",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF009387",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF009387",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF009387",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF009387",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF009387",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF009387",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF009387",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF026387",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF026387",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF026387",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF026387",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF026387",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF026387",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF026387",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF026387",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF026387",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF026387",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF026387",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF026387",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF026387",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF026387",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF009426",
+            "value": 100,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF009426",
+            "value": 100,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF009426",
+            "value": 100,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF009426",
+            "value": 100,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF009426",
+            "value": 100,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF009426",
+            "value": 100,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF009426",
+            "value": 100,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF009426",
+            "value": 100,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF009426",
+            "value": 100,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF009426",
+            "value": 100,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF009426",
+            "value": 100,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF009426",
+            "value": 100,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF009426",
+            "value": 100,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF009426",
+            "value": 100,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF016979",
+            "value": 0.02,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF016979",
+            "value": 0.02,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF016979",
+            "value": 0.02,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF016979",
+            "value": 0.02,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF016979",
+            "value": 0.02,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF016979",
+            "value": 0.02,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF016979",
+            "value": 0.02,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF016979",
+            "value": 0.02,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF016979",
+            "value": 0.02,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF016979",
+            "value": 0.02,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF016979",
+            "value": 0.02,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF016979",
+            "value": 0.02,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF016979",
+            "value": 0.02,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF016979",
+            "value": 0.02,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF005455",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF005455",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF005455",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF005455",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF005455",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF005455",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF005455",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF005455",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF005455",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF005455",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF005455",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF005455",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF005455",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF005455",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF005474",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF005474",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF005474",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF005474",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF005474",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF005474",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF005474",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF005474",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF005474",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF005474",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF005474",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF005474",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF005474",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF005474",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF000507",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF000507",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF000507",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF000507",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF000507",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF000507",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF000507",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF000507",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF000507",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF000507",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF000507",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF000507",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF000507",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF000507",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF003848",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF003848",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF003848",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF003848",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF003848",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF003848",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF003848",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF003848",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF003848",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF003848",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF003848",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF003848",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF003848",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF003848",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF008435",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF008435",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF008435",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF008435",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF008435",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF008435",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF008435",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF008435",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF008435",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF008435",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF008435",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF008435",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF008435",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF008435",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF026126",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF026126",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF026126",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF026126",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF026126",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF026126",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF026126",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF026126",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF026126",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF026126",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF026126",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF026126",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF026126",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF026126",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF009428",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF009428",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF009428",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF009428",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF009428",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF009428",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF009428",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF009428",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF009428",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF009428",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF009428",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF009428",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF009428",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF009428",
+            "value": false,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF009434",
+            "value": "EV010834",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF009434",
+            "value": "EV010834",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF009434",
+            "value": "EV010834",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF009434",
+            "value": "EV010834",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF009434",
+            "value": "EV010834",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF009434",
+            "value": "EV010834",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF009434",
+            "value": "EV010834",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF009434",
+            "value": "EV010834",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF009434",
+            "value": "EV010834",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF009434",
+            "value": "EV010834",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF009434",
+            "value": "EV010834",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF009434",
+            "value": "EV010834",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF009434",
+            "value": "EV010834",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF009434",
+            "value": "EV010834",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF009435",
+            "value": "EV000509",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF009435",
+            "value": "EV000509",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF009435",
+            "value": "EV000509",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF009435",
+            "value": "EV000509",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF009435",
+            "value": "EV000509",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF009435",
+            "value": "EV000509",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF009435",
+            "value": "EV000509",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF009435",
+            "value": "EV000509",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF009435",
+            "value": "EV000509",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF009435",
+            "value": "EV000509",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF009435",
+            "value": "EV000509",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF009435",
+            "value": "EV000509",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF009435",
+            "value": "EV000509",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF009435",
+            "value": "EV000509",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF009436",
+            "value": "EV000494",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF009436",
+            "value": "EV000494",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF009436",
+            "value": "EV000494",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF009436",
+            "value": "EV000494",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF009436",
+            "value": "EV000494",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF009436",
+            "value": "EV000494",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF009436",
+            "value": "EV000494",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF009436",
+            "value": "EV000494",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF009436",
+            "value": "EV000494",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF009436",
+            "value": "EV000494",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF009436",
+            "value": "EV000494",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF009436",
+            "value": "EV000494",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF009436",
+            "value": "EV000494",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF009436",
+            "value": "EV000494",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF009437",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF009437",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF009437",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF009437",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF009437",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF009437",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF009437",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF009437",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF009437",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF009437",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF009437",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF009437",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF009437",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF009437",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF026130",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF026130",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF026130",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF026130",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF026130",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF026130",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF026130",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF026130",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF026130",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF026130",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF026130",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF026130",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF026130",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF026130",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF009438",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF009438",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF009438",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF009438",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF009438",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF009438",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF009438",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF009438",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF009438",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF009438",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF009438",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF009438",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF009438",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF009438",
+            "value": true,
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF021386",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF021386",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF021386",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF021386",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF021386",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF021386",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF021386",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF021386",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF021386",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF021386",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF021386",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF021386",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF021386",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF021386",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF020013",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF020013",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF020013",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF020013",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF020013",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF020013",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF020013",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF020013",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF020013",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF020013",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF020013",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF020013",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF020013",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF020013",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF021387",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF021387",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF021387",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF021387",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF021387",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF021387",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF021387",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF021387",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF021387",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF021387",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF021387",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF021387",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF021387",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF021387",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF010896",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF010896",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF010896",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF010896",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF010896",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF010896",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF010896",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF010896",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF010896",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF010896",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF010896",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF010896",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF010896",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF010896",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF018984",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF018984",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF018984",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF018984",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF018984",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF018984",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF018984",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF018984",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF018984",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF018984",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF018984",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF018984",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF018984",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF018984",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF018985",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF018985",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF018985",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF018985",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF018985",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF018985",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF018985",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF018985",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF018985",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF018985",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF018985",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF018985",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF018985",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF018985",
+            "value": "EV000154",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF019182",
+            "value": "EV010818",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF019182",
+            "value": "EV010818",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF019182",
+            "value": "EV010818",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF019182",
+            "value": "EV010818",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF019182",
+            "value": "EV010818",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF019182",
+            "value": "EV010818",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF019182",
+            "value": "EV010818",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF019182",
+            "value": "EV010818",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF019182",
+            "value": "EV010818",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF019182",
+            "value": "EV010818",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF019182",
+            "value": "EV010818",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF019182",
+            "value": "EV010818",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF019182",
+            "value": "EV010818",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF019182",
+            "value": "EV010818",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF019183",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF019183",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF019183",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF019183",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF019183",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF019183",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF019183",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF019183",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF019183",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF019183",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF019183",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF019183",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF019183",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF019183",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF019184",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF019184",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF019184",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF019184",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF019184",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF019184",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF019184",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF019184",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF019184",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF019184",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF019184",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF019184",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF019184",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF019184",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF019185",
+            "value": "EV010818",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF019185",
+            "value": "EV010818",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF019185",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF019185",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF019185",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF019185",
+            "value": "EV010818",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF019185",
+            "value": "EV010818",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF019185",
+            "value": "EV010818",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF019185",
+            "value": "EV010818",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF019185",
+            "value": "EV010818",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF019185",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF019185",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF019185",
+            "value": "EV010818",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF019185",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF019186",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF019186",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF019186",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF019186",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF019186",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF019186",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF019186",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF019186",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF019186",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF019186",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF019186",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF019186",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF019186",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF019186",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF019187",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF019187",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF019187",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF019187",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF019187",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF019187",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF019187",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF019187",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF019187",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF019187",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF019187",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF019187",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF019187",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF019187",
+            "value": "EV007056",
+            "releases": [
+                "ETIM-10.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF010777",
+            "value": "EV003295",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF010777",
+            "value": "EV003295",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF010777",
+            "value": "EV003295",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF010777",
+            "value": "EV003295",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF010777",
+            "value": "EV003295",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF010777",
+            "value": "EV003295",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF010777",
+            "value": "EV003295",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF010777",
+            "value": "EV003295",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF010777",
+            "value": "EV003295",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF010777",
+            "value": "EV003295",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF010777",
+            "value": "EV003295",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF010777",
+            "value": "EV003295",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF010777",
+            "value": "EV003295",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF010777",
+            "value": "EV003295",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0",
+                "ETIM-8.0"
+            ]
+        },
+        {
+            "sku": "8000033712",
+            "feature": "EF017250",
+            "value": "EV000599",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000033713",
+            "feature": "EF017250",
+            "value": "EV000599",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000049514",
+            "feature": "EF017250",
+            "value": "EV000599",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000049527",
+            "feature": "EF017250",
+            "value": "EV000599",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000049528",
+            "feature": "EF017250",
+            "value": "EV000599",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000049529",
+            "feature": "EF017250",
+            "value": "EV000599",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000049684",
+            "feature": "EF017250",
+            "value": "EV000599",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000049686",
+            "feature": "EF017250",
+            "value": "EV000599",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000049691",
+            "feature": "EF017250",
+            "value": "EV000599",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000049838",
+            "feature": "EF017250",
+            "value": "EV000599",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000049839",
+            "feature": "EF017250",
+            "value": "EV000599",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000049849",
+            "feature": "EF017250",
+            "value": "EV000599",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000049851",
+            "feature": "EF017250",
+            "value": "EV000599",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        },
+        {
+            "sku": "8000059489",
+            "feature": "EF017250",
+            "value": "EV000599",
+            "releases": [
+                "ETIM-10.0",
+                "ETIM-9.0"
+            ]
+        }
+    ]
+}

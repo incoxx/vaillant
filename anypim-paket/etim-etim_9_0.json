@@ -1,0 +1,1180 @@
+{
+    "format": "anypim-etim/1",
+    "release": "ETIM-9.0",
+    "groups": [
+        {
+            "code": "EG015210",
+            "en": "Boilers and heaters"
+        }
+    ],
+    "classes": [
+        {
+            "code": "EC012034",
+            "group": "EG015210",
+            "version": 4,
+            "en": "Heat pump (air/water) monobloc type",
+            "features": [
+                {
+                    "code": "EF024378",
+                    "values": [
+                        "EV007419",
+                        "EV007124",
+                        "EV017506"
+                    ]
+                },
+                {
+                    "code": "EF025889",
+                    "unit": "EU570418"
+                },
+                {
+                    "code": "EF017054",
+                    "unit": "EU570418"
+                },
+                {
+                    "code": "EF025890"
+                },
+                {
+                    "code": "EF010933"
+                },
+                {
+                    "code": "EF009364"
+                },
+                {
+                    "code": "EF021349"
+                },
+                {
+                    "code": "EF000462",
+                    "values": [
+                        "EV021747",
+                        "EV011491",
+                        "EV000358",
+                        "EV000154"
+                    ]
+                },
+                {
+                    "code": "EF026384",
+                    "values": [
+                        "EV022103",
+                        "EV023103",
+                        "EV011603",
+                        "EV000154"
+                    ]
+                },
+                {
+                    "code": "EF009424"
+                },
+                {
+                    "code": "EF021195"
+                },
+                {
+                    "code": "EF009459"
+                },
+                {
+                    "code": "EF009440"
+                },
+                {
+                    "code": "EF009441",
+                    "unit": "EU570418"
+                },
+                {
+                    "code": "EF009442",
+                    "unit": "EU570418"
+                },
+                {
+                    "code": "EF023919"
+                },
+                {
+                    "code": "EF020666"
+                },
+                {
+                    "code": "EF009386"
+                },
+                {
+                    "code": "EF009387"
+                },
+                {
+                    "code": "EF026387"
+                },
+                {
+                    "code": "EF009426",
+                    "unit": "EU570382"
+                },
+                {
+                    "code": "EF024945",
+                    "values": [
+                        "EV015317",
+                        "EV022300",
+                        "EV022510",
+                        "EV022304",
+                        "EV022305",
+                        "EV017332",
+                        "EV018213",
+                        "EV019752",
+                        "EV017678",
+                        "EV018214",
+                        "EV000154"
+                    ]
+                },
+                {
+                    "code": "EF013833",
+                    "unit": "EU570039"
+                },
+                {
+                    "code": "EF016979"
+                },
+                {
+                    "code": "EF005502",
+                    "unit": "EU570079"
+                },
+                {
+                    "code": "EF000351"
+                },
+                {
+                    "code": "EF005455",
+                    "values": [
+                        "EV008013",
+                        "EV008017",
+                        "EV008015",
+                        "EV000154"
+                    ]
+                },
+                {
+                    "code": "EF004149",
+                    "unit": "EU570459"
+                },
+                {
+                    "code": "EF000008",
+                    "unit": "EU570448"
+                },
+                {
+                    "code": "EF000040",
+                    "unit": "EU570448"
+                },
+                {
+                    "code": "EF000049",
+                    "unit": "EU570448"
+                },
+                {
+                    "code": "EF000167",
+                    "unit": "EU570039"
+                },
+                {
+                    "code": "EF006343",
+                    "unit": "EU570555"
+                },
+                {
+                    "code": "EF025880",
+                    "unit": "EU570480"
+                },
+                {
+                    "code": "EF026125",
+                    "unit": "EU570480"
+                },
+                {
+                    "code": "EF009427",
+                    "unit": "EU570056"
+                },
+                {
+                    "code": "EF025891",
+                    "unit": "EU570073"
+                },
+                {
+                    "code": "EF006340",
+                    "unit": "EU570451"
+                },
+                {
+                    "code": "EF006333",
+                    "unit": "EU570073"
+                },
+                {
+                    "code": "EF025884",
+                    "unit": "EU570449"
+                },
+                {
+                    "code": "EF025885",
+                    "unit": "EU570056"
+                },
+                {
+                    "code": "EF025887",
+                    "unit": "EU570448"
+                },
+                {
+                    "code": "EF020863",
+                    "values": [
+                        "EV006932",
+                        "EV006927",
+                        "EV020127",
+                        "EV020129",
+                        "EV000154"
+                    ]
+                },
+                {
+                    "code": "EF005474",
+                    "values": [
+                        "EV006404",
+                        "EV006606",
+                        "EV006607",
+                        "EV006405",
+                        "EV006608",
+                        "EV006408",
+                        "EV010200",
+                        "EV006409",
+                        "EV006410",
+                        "EV006411",
+                        "EV006412",
+                        "EV006609",
+                        "EV006413",
+                        "EV006414",
+                        "EV006415",
+                        "EV006416",
+                        "EV006417",
+                        "EV006610",
+                        "EV006418",
+                        "EV006611",
+                        "EV006612",
+                        "EV006613",
+                        "EV006614",
+                        "EV006419",
+                        "EV006420",
+                        "EV006615",
+                        "EV006616",
+                        "EV006617",
+                        "EV006618",
+                        "EV006421",
+                        "EV006422",
+                        "EV006423",
+                        "EV006619",
+                        "EV006620",
+                        "EV009850",
+                        "EV009851",
+                        "EV006621",
+                        "EV009852",
+                        "EV006622",
+                        "EV000154"
+                    ]
+                },
+                {
+                    "code": "EF000507"
+                },
+                {
+                    "code": "EF003848"
+                },
+                {
+                    "code": "EF008435"
+                },
+                {
+                    "code": "EF026126"
+                },
+                {
+                    "code": "EF009428"
+                },
+                {
+                    "code": "EF009434",
+                    "values": [
+                        "EV005866",
+                        "EV010834"
+                    ]
+                },
+                {
+                    "code": "EF009435",
+                    "values": [
+                        "EV000460",
+                        "EV000461",
+                        "EV000509"
+                    ]
+                },
+                {
+                    "code": "EF009436",
+                    "values": [
+                        "EV000494",
+                        "EV004710",
+                        "EV000358"
+                    ]
+                },
+                {
+                    "code": "EF009437",
+                    "values": [
+                        "EV020201",
+                        "EV000552",
+                        "EV011606",
+                        "EV000154"
+                    ]
+                },
+                {
+                    "code": "EF026130"
+                },
+                {
+                    "code": "EF009438"
+                },
+                {
+                    "code": "EF009439",
+                    "unit": "EU570459"
+                },
+                {
+                    "code": "EF010784"
+                },
+                {
+                    "code": "EF010785"
+                },
+                {
+                    "code": "EF010786"
+                },
+                {
+                    "code": "EF010787"
+                },
+                {
+                    "code": "EF010788"
+                },
+                {
+                    "code": "EF010789"
+                },
+                {
+                    "code": "EF010599",
+                    "unit": "EU570382"
+                },
+                {
+                    "code": "EF016994",
+                    "values": [
+                        "EV010818",
+                        "EV007056",
+                        "EV007055",
+                        "EV000896",
+                        "EV000074",
+                        "EV000084",
+                        "EV000413",
+                        "EV000647",
+                        "EV000334",
+                        "EV004701"
+                    ]
+                },
+                {
+                    "code": "EF010777",
+                    "values": [
+                        "EV011136",
+                        "EV021036",
+                        "EV010494",
+                        "EV002065",
+                        "EV003295",
+                        "EV000141",
+                        "EV003296",
+                        "EV003297"
+                    ]
+                },
+                {
+                    "code": "EF016995",
+                    "values": [
+                        "EV010818",
+                        "EV007056",
+                        "EV007055",
+                        "EV000896",
+                        "EV000074",
+                        "EV000084",
+                        "EV000413",
+                        "EV000647",
+                        "EV000334",
+                        "EV004701"
+                    ]
+                },
+                {
+                    "code": "EF017250",
+                    "values": [
+                        "EV000599",
+                        "EV000600",
+                        "EV000069"
+                    ]
+                },
+                {
+                    "code": "EF000633",
+                    "unit": "EU570403"
+                }
+            ],
+            "de": "Wärmepumpe (Luft/Wasser) Monoblock-Ausführung"
+        }
+    ],
+    "features": [
+        {
+            "code": "EF000008",
+            "type": "N",
+            "en": "Width"
+        },
+        {
+            "code": "EF000040",
+            "type": "N",
+            "en": "Height"
+        },
+        {
+            "code": "EF000049",
+            "type": "N",
+            "en": "Depth"
+        },
+        {
+            "code": "EF000167",
+            "type": "N",
+            "en": "Weight"
+        },
+        {
+            "code": "EF000351",
+            "type": "N",
+            "en": "Number of phases"
+        },
+        {
+            "code": "EF000462",
+            "type": "A",
+            "en": "Type of regulation"
+        },
+        {
+            "code": "EF000507",
+            "type": "L",
+            "en": "Cascadable"
+        },
+        {
+            "code": "EF000633",
+            "type": "N",
+            "en": "Tank volume"
+        },
+        {
+            "code": "EF003848",
+            "type": "L",
+            "en": "Remote operation"
+        },
+        {
+            "code": "EF004149",
+            "type": "N",
+            "en": "Fuse size of the device"
+        },
+        {
+            "code": "EF005455",
+            "type": "A",
+            "en": "Frequency"
+        },
+        {
+            "code": "EF005474",
+            "type": "A",
+            "en": "Degree of protection (IP)"
+        },
+        {
+            "code": "EF005502",
+            "type": "R",
+            "en": "Connection voltage"
+        },
+        {
+            "code": "EF006333",
+            "type": "N",
+            "en": "Max. heating water supply temperature"
+        },
+        {
+            "code": "EF006340",
+            "type": "R",
+            "en": "Air volume"
+        },
+        {
+            "code": "EF006343",
+            "type": "R",
+            "en": "Sound level (in operation)"
+        },
+        {
+            "code": "EF008435",
+            "type": "L",
+            "en": "Data transfer via USB"
+        },
+        {
+            "code": "EF009364",
+            "type": "L",
+            "en": "Suitable for additional heating central heating"
+        },
+        {
+            "code": "EF009386",
+            "type": "L",
+            "en": "Regulation for central heating boiler control"
+        },
+        {
+            "code": "EF009387",
+            "type": "L",
+            "en": "Regulation for buffer tank control"
+        },
+        {
+            "code": "EF009424",
+            "type": "L",
+            "en": "External controller required"
+        },
+        {
+            "code": "EF009426",
+            "type": "R",
+            "en": "Modulation percentage"
+        },
+        {
+            "code": "EF009427",
+            "type": "N",
+            "en": "External pressure system pump available at nominal flow"
+        },
+        {
+            "code": "EF009428",
+            "type": "L",
+            "en": "Data transfer via bus connection"
+        },
+        {
+            "code": "EF009434",
+            "type": "A",
+            "en": "Type of pump (system pump)"
+        },
+        {
+            "code": "EF009435",
+            "type": "A",
+            "en": "Type voltage pump (system pump)"
+        },
+        {
+            "code": "EF009436",
+            "type": "A",
+            "en": "Speed control pump (system pump)"
+        },
+        {
+            "code": "EF009437",
+            "type": "A",
+            "en": "Type of speed control (system pump)"
+        },
+        {
+            "code": "EF009438",
+            "type": "L",
+            "en": "Sofstarter built-in"
+        },
+        {
+            "code": "EF009439",
+            "type": "N",
+            "en": "Limitation max. electric power consumption"
+        },
+        {
+            "code": "EF009440",
+            "type": "L",
+            "en": "Suitable for active cooling"
+        },
+        {
+            "code": "EF009441",
+            "type": "R",
+            "en": "Cooling performance at 35/18 °C according to EN 14511"
+        },
+        {
+            "code": "EF009442",
+            "type": "R",
+            "en": "Cooling performance at 35/7 °C according to EN 14511"
+        },
+        {
+            "code": "EF009459",
+            "type": "L",
+            "en": "Hot tap water control integrated"
+        },
+        {
+            "code": "EF010599",
+            "type": "N",
+            "en": "Water heating energy efficiency (Nwh)"
+        },
+        {
+            "code": "EF010777",
+            "type": "A",
+            "en": "Capacity profile"
+        },
+        {
+            "code": "EF010784",
+            "type": "N",
+            "en": "SEER low temperature application (35 °C) at average conditions"
+        },
+        {
+            "code": "EF010785",
+            "type": "N",
+            "en": "SEER low temperature application (35 °C) at colder conditions"
+        },
+        {
+            "code": "EF010786",
+            "type": "N",
+            "en": "SEER low temperature application (35 °C) at warmer conditions"
+        },
+        {
+            "code": "EF010787",
+            "type": "N",
+            "en": "SEER middle temperature application (55 °C) at average conditions"
+        },
+        {
+            "code": "EF010788",
+            "type": "N",
+            "en": "SEER middle temperature application (55 °C) at colder conditions"
+        },
+        {
+            "code": "EF010789",
+            "type": "N",
+            "en": "SEER middle temperature application (55 °C) at warmer conditions"
+        },
+        {
+            "code": "EF010933",
+            "type": "N",
+            "en": "COPd at Tj = +7 °C"
+        },
+        {
+            "code": "EF013833",
+            "type": "N",
+            "en": "Refrigerant pre-charge"
+        },
+        {
+            "code": "EF016979",
+            "type": "N",
+            "en": "Global warming potential (GWP)"
+        },
+        {
+            "code": "EF016994",
+            "type": "A",
+            "en": "Energy efficiency class room heating (811/2013/EU)"
+        },
+        {
+            "code": "EF016995",
+            "type": "A",
+            "en": "Energy efficiency class water heating (811/2013/EU)"
+        },
+        {
+            "code": "EF017054",
+            "type": "N",
+            "en": "Heating capacity at -7/35 °C according to EN 14511"
+        },
+        {
+            "code": "EF017250",
+            "type": "A",
+            "en": "PED (Pressure Equipment Directive) category according to 2014/68/EU"
+        },
+        {
+            "code": "EF020666",
+            "type": "L",
+            "en": "Swimming pool controls"
+        },
+        {
+            "code": "EF020863",
+            "type": "A",
+            "en": "Nominal diameter central heating"
+        },
+        {
+            "code": "EF021195",
+            "type": "L",
+            "en": "Suitable for hot tap water"
+        },
+        {
+            "code": "EF021349",
+            "type": "L",
+            "en": "Room temperature control"
+        },
+        {
+            "code": "EF023919",
+            "type": "L",
+            "en": "Suitable for swimming pool water heating"
+        },
+        {
+            "code": "EF024378",
+            "type": "A",
+            "en": "Device emplacement"
+        },
+        {
+            "code": "EF024945",
+            "type": "A",
+            "en": "Type of refrigerant"
+        },
+        {
+            "code": "EF025880",
+            "type": "N",
+            "en": "Sound performance level according to EN 12102 at 0/35 °C"
+        },
+        {
+            "code": "EF025884",
+            "type": "N",
+            "en": "Nominal volume flow rate output system"
+        },
+        {
+            "code": "EF025885",
+            "type": "N",
+            "en": "Max. operating pressure output system"
+        },
+        {
+            "code": "EF025887",
+            "type": "N",
+            "en": "Outer pipe diameter connection output system"
+        },
+        {
+            "code": "EF025889",
+            "type": "N",
+            "en": "Heating capacity at 7/35 °C according to EN 14511"
+        },
+        {
+            "code": "EF025890",
+            "type": "N",
+            "en": "COP at 7/35 °C according to EN 14511"
+        },
+        {
+            "code": "EF025891",
+            "type": "R",
+            "en": "Air temperature"
+        },
+        {
+            "code": "EF026125",
+            "type": "N",
+            "en": "Sound pressure level according to EN 12102 at 0/35 °C at 1 m distance"
+        },
+        {
+            "code": "EF026126",
+            "type": "L",
+            "en": "Data transfer via internet"
+        },
+        {
+            "code": "EF026130",
+            "type": "L",
+            "en": "Connection and control multiple output systems possible"
+        },
+        {
+            "code": "EF026384",
+            "type": "A",
+            "en": "Kind of optimization"
+        },
+        {
+            "code": "EF026387",
+            "type": "L",
+            "en": "Modulating compressor"
+        }
+    ],
+    "values": [
+        {
+            "code": "EV000069",
+            "en": "3"
+        },
+        {
+            "code": "EV000074",
+            "en": "B"
+        },
+        {
+            "code": "EV000084",
+            "en": "C"
+        },
+        {
+            "code": "EV000141",
+            "en": "L"
+        },
+        {
+            "code": "EV000154",
+            "en": "Other"
+        },
+        {
+            "code": "EV000334",
+            "en": "F"
+        },
+        {
+            "code": "EV000358",
+            "en": "External"
+        },
+        {
+            "code": "EV000413",
+            "en": "D"
+        },
+        {
+            "code": "EV000460",
+            "en": "AC"
+        },
+        {
+            "code": "EV000461",
+            "en": "DC"
+        },
+        {
+            "code": "EV000494",
+            "en": "None"
+        },
+        {
+            "code": "EV000509",
+            "en": "AC/DC"
+        },
+        {
+            "code": "EV000552",
+            "en": "Continuously variable"
+        },
+        {
+            "code": "EV000599",
+            "en": "1"
+        },
+        {
+            "code": "EV000600",
+            "en": "2"
+        },
+        {
+            "code": "EV000647",
+            "en": "E"
+        },
+        {
+            "code": "EV000896",
+            "en": "A"
+        },
+        {
+            "code": "EV002065",
+            "en": "S"
+        },
+        {
+            "code": "EV003295",
+            "en": "M"
+        },
+        {
+            "code": "EV003296",
+            "en": "XL"
+        },
+        {
+            "code": "EV003297",
+            "en": "XXL"
+        },
+        {
+            "code": "EV004701",
+            "en": "G"
+        },
+        {
+            "code": "EV004710",
+            "en": "Built-in (integrated)"
+        },
+        {
+            "code": "EV005866",
+            "en": "Standard"
+        },
+        {
+            "code": "EV006404",
+            "en": "IP00"
+        },
+        {
+            "code": "EV006405",
+            "en": "IP20"
+        },
+        {
+            "code": "EV006408",
+            "en": "IP24"
+        },
+        {
+            "code": "EV006409",
+            "en": "IP2X"
+        },
+        {
+            "code": "EV006410",
+            "en": "IP30"
+        },
+        {
+            "code": "EV006411",
+            "en": "IP31"
+        },
+        {
+            "code": "EV006412",
+            "en": "IP32"
+        },
+        {
+            "code": "EV006413",
+            "en": "IP34"
+        },
+        {
+            "code": "EV006414",
+            "en": "IP3X"
+        },
+        {
+            "code": "EV006415",
+            "en": "IP40"
+        },
+        {
+            "code": "EV006416",
+            "en": "IP41"
+        },
+        {
+            "code": "EV006417",
+            "en": "IP42"
+        },
+        {
+            "code": "EV006418",
+            "en": "IP44"
+        },
+        {
+            "code": "EV006419",
+            "en": "IP54"
+        },
+        {
+            "code": "EV006420",
+            "en": "IP55"
+        },
+        {
+            "code": "EV006421",
+            "en": "IP65"
+        },
+        {
+            "code": "EV006422",
+            "en": "IP66"
+        },
+        {
+            "code": "EV006423",
+            "en": "IP67"
+        },
+        {
+            "code": "EV006606",
+            "en": "IP10"
+        },
+        {
+            "code": "EV006607",
+            "en": "IP12"
+        },
+        {
+            "code": "EV006608",
+            "en": "IP22"
+        },
+        {
+            "code": "EV006609",
+            "en": "IP33"
+        },
+        {
+            "code": "EV006610",
+            "en": "IP43"
+        },
+        {
+            "code": "EV006611",
+            "en": "IP45"
+        },
+        {
+            "code": "EV006612",
+            "en": "IP50"
+        },
+        {
+            "code": "EV006613",
+            "en": "IP52"
+        },
+        {
+            "code": "EV006614",
+            "en": "IP53"
+        },
+        {
+            "code": "EV006615",
+            "en": "IP56"
+        },
+        {
+            "code": "EV006616",
+            "en": "IP57"
+        },
+        {
+            "code": "EV006617",
+            "en": "IP58"
+        },
+        {
+            "code": "EV006618",
+            "en": "IP64"
+        },
+        {
+            "code": "EV006619",
+            "en": "IP68"
+        },
+        {
+            "code": "EV006620",
+            "en": "IPX0"
+        },
+        {
+            "code": "EV006621",
+            "en": "IPX4"
+        },
+        {
+            "code": "EV006622",
+            "en": "IPX7"
+        },
+        {
+            "code": "EV006927",
+            "en": "1 1/4 inch external"
+        },
+        {
+            "code": "EV006932",
+            "en": "1 inch external"
+        },
+        {
+            "code": "EV007055",
+            "en": "A+"
+        },
+        {
+            "code": "EV007056",
+            "en": "A++"
+        },
+        {
+            "code": "EV007124",
+            "en": "Outdoor positioning"
+        },
+        {
+            "code": "EV007419",
+            "en": "Indoor positioning"
+        },
+        {
+            "code": "EV008013",
+            "en": "50 Hz"
+        },
+        {
+            "code": "EV008015",
+            "en": "50/60 Hz"
+        },
+        {
+            "code": "EV008017",
+            "en": "60 Hz"
+        },
+        {
+            "code": "EV009850",
+            "en": "IPX1"
+        },
+        {
+            "code": "EV009851",
+            "en": "IPX3"
+        },
+        {
+            "code": "EV009852",
+            "en": "IPX5"
+        },
+        {
+            "code": "EV010200",
+            "en": "IP25"
+        },
+        {
+            "code": "EV010494",
+            "en": "XS"
+        },
+        {
+            "code": "EV010818",
+            "en": "A+++"
+        },
+        {
+            "code": "EV010834",
+            "en": "Energy saving"
+        },
+        {
+            "code": "EV011136",
+            "en": "XXXS"
+        },
+        {
+            "code": "EV011491",
+            "en": "Weather-dependent control"
+        },
+        {
+            "code": "EV011603",
+            "en": "Space sensor"
+        },
+        {
+            "code": "EV011606",
+            "en": "Automatically controlled on dT"
+        },
+        {
+            "code": "EV015317",
+            "en": "R32"
+        },
+        {
+            "code": "EV017332",
+            "en": "R448a"
+        },
+        {
+            "code": "EV017506",
+            "en": "Indoor and outdoor positioning"
+        },
+        {
+            "code": "EV017678",
+            "en": "R454c"
+        },
+        {
+            "code": "EV018213",
+            "en": "R452a"
+        },
+        {
+            "code": "EV018214",
+            "en": "R744"
+        },
+        {
+            "code": "EV019752",
+            "en": "R454b"
+        },
+        {
+            "code": "EV020127",
+            "en": "22 mm"
+        },
+        {
+            "code": "EV020129",
+            "en": "28 mm"
+        },
+        {
+            "code": "EV020201",
+            "en": "Stepped"
+        },
+        {
+            "code": "EV021036",
+            "en": "XXS"
+        },
+        {
+            "code": "EV021747",
+            "en": "On/Off"
+        },
+        {
+            "code": "EV022103",
+            "en": "OpenTherm"
+        },
+        {
+            "code": "EV022300",
+            "en": "R134a"
+        },
+        {
+            "code": "EV022304",
+            "en": "R407c"
+        },
+        {
+            "code": "EV022305",
+            "en": "R410a"
+        },
+        {
+            "code": "EV022510",
+            "en": "R290"
+        },
+        {
+            "code": "EV023103",
+            "en": "Room thermostat"
+        }
+    ],
+    "units": [
+        {
+            "code": "EU570039",
+            "symbol": "kg"
+        },
+        {
+            "code": "EU570056",
+            "symbol": "bar"
+        },
+        {
+            "code": "EU570073",
+            "symbol": "°C"
+        },
+        {
+            "code": "EU570079",
+            "symbol": "V"
+        },
+        {
+            "code": "EU570382",
+            "symbol": "%"
+        },
+        {
+            "code": "EU570403",
+            "symbol": "l"
+        },
+        {
+            "code": "EU570418",
+            "symbol": "kW"
+        },
+        {
+            "code": "EU570448",
+            "symbol": "mm"
+        },
+        {
+            "code": "EU570449",
+            "symbol": "l/s"
+        },
+        {
+            "code": "EU570451",
+            "symbol": "m³/h"
+        },
+        {
+            "code": "EU570459",
+            "symbol": "A"
+        },
+        {
+            "code": "EU570480",
+            "symbol": "dB"
+        },
+        {
+            "code": "EU570555",
+            "symbol": "dB(A)"
+        }
+    ]
+}
